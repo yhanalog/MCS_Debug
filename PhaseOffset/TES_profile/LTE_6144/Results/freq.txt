@@ -1,0 +1,184 @@
+fc=3GHz
+
+Tone frequency =  -9.24  MHz, Delta angle =  -4.183803032661542
+Tone frequency =  -6.24  MHz, Delta angle =  -4.080175651653537
+Tone frequency =  -3.12  MHz, Delta angle =  -3.9340723455292057
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  3.732289022351121
+Tone frequency =  6.12  MHz, Delta angle =  3.702328440942107
+Tone frequency =  9.12  MHz, Delta angle =  3.5443276603833587
+Tone frequency =  12.24  MHz, Delta angle =  3.4659258237811374
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure>
+
+
+fc=2GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -8.193983338466918
+Tone frequency =  -6.12  MHz, Delta angle =  -7.05127515012541
+Tone frequency =  -3.12  MHz, Delta angle =  -5.9954739357348314
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  3.8045745948066374
+Tone frequency =  6.12  MHz, Delta angle =  2.7734058012761142
+Tone frequency =  9.24  MHz, Delta angle =  1.6963266399125747
+Tone frequency =  12.24  MHz, Delta angle =  0.7141614200597147
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure> 
+
+
+fc=1GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  3.569824052132648
+Tone frequency =  -6.12  MHz, Delta angle =  3.2431747916529683
+Tone frequency =  -3.12  MHz, Delta angle =  3.50330552878401
+Tone frequency =  0.0  MHz, Delta angle =  -0.0
+Tone frequency =  3.0  MHz, Delta angle =  -3.3405427706801047
+Tone frequency =  6.12  MHz, Delta angle =  -3.4623268535214153
+Tone frequency =  9.24  MHz, Delta angle =  -3.569380700617698
+Tone frequency =  12.24  MHz, Delta angle =  -3.336370134077828
+
+
+Two LO
+
+fc=3GHz - suspected sample offset
+Tone frequency =  -9.24  MHz, Delta angle =  55.71502421015626
+Tone frequency =  -6.24  MHz, Delta angle =  37.005178917017275
+Tone frequency =  -3.12  MHz, Delta angle =  19.949501018726664
+Tone frequency =  0.0  MHz, Delta angle =  -0.0
+Tone frequency =  3.0  MHz, Delta angle =  16.058925083316872
+Tone frequency =  6.12  MHz, Delta angle =  34.1740901063075
+Tone frequency =  9.12  MHz, Delta angle =  52.726981090592275
+Tone frequency =  12.24  MHz, Delta angle =  70.17258106252231
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure> ^C
+
+fc=3GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  3.1625928157199903
+Tone frequency =  -6.24  MHz, Delta angle =  3.165691473520005
+Tone frequency =  -3.12  MHz, Delta angle =  3.3570810872633565
+Tone frequency =  0.0  MHz, Delta angle =  -0.0
+Tone frequency =  3.0  MHz, Delta angle =  -3.9922942925119687
+Tone frequency =  6.12  MHz, Delta angle =  -3.641103646702425
+Tone frequency =  9.12  MHz, Delta angle =  -3.816747559668217
+Tone frequency =  12.24  MHz, Delta angle =  -4.177564879683646
+
+
+fc=2GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -4.352546238187249
+Tone frequency =  -6.12  MHz, Delta angle =  -3.21499970938715
+Tone frequency =  -3.12  MHz, Delta angle =  -2.139941445832159
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  -0.048959735353634126
+Tone frequency =  6.12  MHz, Delta angle =  -1.2321610184410547
+Tone frequency =  9.24  MHz, Delta angle =  -2.1808437777785583
+Tone frequency =  12.24  MHz, Delta angle =  -3.4043438255721408
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure> 
+
+
+fc = 1GHz
+Tone frequency =  -9.24  MHz, Delta angle =  5.9205344538204345
+Tone frequency =  -6.12  MHz, Delta angle =  6.110455147895812
+Tone frequency =  -3.12  MHz, Delta angle =  5.189749180219218
+Tone frequency =  0.0  MHz, Delta angle =  -0.0
+Tone frequency =  3.0  MHz, Delta angle =  -5.821286352266981
+Tone frequency =  6.12  MHz, Delta angle =  -5.650831384512072
+Tone frequency =  9.24  MHz, Delta angle =  -5.835659754418516
+Tone frequency =  12.24  MHz, Delta angle =  -5.316050277212901
+
+
+
+
+Cable swapped
+Two LO
+fc = 3GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -28.365491718155223
+Tone frequency =  -6.24  MHz, Delta angle =  -28.279629761046344
+Tone frequency =  -3.12  MHz, Delta angle =  -28.958467308636013
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  28.730624709713457
+Tone frequency =  6.12  MHz, Delta angle =  28.658372150663
+Tone frequency =  9.12  MHz, Delta angle =  29.310536675058092
+Tone frequency =  12.24  MHz, Delta angle =  28.78912255678287
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure> 
+
+fc = 2GHz
+\Measure\main.py' 
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -11.534526993441855
+Tone frequency =  -6.12  MHz, Delta angle =  -13.232382964161552
+Tone frequency =  -3.12  MHz, Delta angle =  -15.777764284297415
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  21.044710603231476
+Tone frequency =  6.12  MHz, Delta angle =  22.88107368969832
+Tone frequency =  9.24  MHz, Delta angle =  24.79170072373668
+Tone frequency =  12.24  MHz, Delta angle =  27.606097016199875
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure> 
+
+fc=1GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -13.847222885905873
+Tone frequency =  -6.12  MHz, Delta angle =  -14.042738030471327
+Tone frequency =  -3.12  MHz, Delta angle =  -16.227121389760843
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  14.778292177733912
+Tone frequency =  6.12  MHz, Delta angle =  16.130678285787035
+Tone frequency =  9.24  MHz, Delta angle =  14.802949522701084
+Tone frequency =  12.24  MHz, Delta angle =  13.949011502040095
+
+
+ONE LO
+fc=1GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -15.2157416667363
+Tone frequency =  -6.12  MHz, Delta angle =  -19.64808218505842
+Tone frequency =  -3.12  MHz, Delta angle =  -15.696030731595556
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  16.96094528094254
+Tone frequency =  6.12  MHz, Delta angle =  15.023600202349247
+Tone frequency =  9.24  MHz, Delta angle =  14.3295737684123
+Tone frequency =  12.24  MHz, Delta angle =  17.969767906603362
+
+fc=2GHz
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -15.82614274489421
+Tone frequency =  -6.12  MHz, Delta angle =  -17.790269481780815
+Tone frequency =  -3.12  MHz, Delta angle =  -19.966550021668105
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  24.60439068641736
+Tone frequency =  6.12  MHz, Delta angle =  27.119940414073906
+Tone frequency =  9.24  MHz, Delta angle =  29.139854638161044
+Tone frequency =  12.24  MHz, Delta angle =  31.71714250667955
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure> 
+
+
+fc=3GHz
+one sample offset
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  19.299070898435563
+Tone frequency =  -6.24  MHz, Delta angle =  1.2181906946257572
+Tone frequency =  -3.12  MHz, Delta angle =  -16.787013351903166
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  52.98598549370344
+Tone frequency =  6.12  MHz, Delta angle =  71.02356602076038
+Tone frequency =  9.12  MHz, Delta angle =  89.11876417002347
+Tone frequency =  12.24  MHz, Delta angle =  107.18742256475427
+
+normal
+
+-be6d-df2d288bf450Tone frequency =  -9.24  MHz, Delta angle =  -34.98660022976653
+Tone frequency =  -6.24  MHz, Delta angle =  -35.045418459779114
+Tone frequency =  -3.12  MHz, Delta angle =  -35.08397054660962
+Tone frequency =  0.0  MHz, Delta angle =  0.0
+Tone frequency =  3.0  MHz, Delta angle =  35.1789172374299
+Tone frequency =  6.12  MHz, Delta angle =  35.21522704111797
+Tone frequency =  9.12  MHz, Delta angle =  35.253271378803426
+Tone frequency =  12.24  MHz, Delta angle =  35.35702873521341
+PS C:\YH\MCS_Debug\PhaseOffset\TES_profile\LTE_6144\TES\Measure> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
